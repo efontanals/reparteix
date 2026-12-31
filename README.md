@@ -1,1 +1,2 @@
 # reparteix
+Projecte de pràctiques
