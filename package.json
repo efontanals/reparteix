@@ -1,0 +1,10 @@
+{
+  "name": "reparteix",
+  "version": "1.0.0",
+  "description": "Reparteix un compte entre amics. Projecte per aprendre GitHub.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
