@@ -17,3 +17,6 @@ test("rebutja dades impossibles", () => {
   assert.throws(() => reparteix(10, 0));
   assert.throws(() => reparteix(10, 2, -5));
 });
+test("no es perd cap cèntim", () => {
+  assert.deepEqual(reparteix(10, 3).parts, [3.34, 3.33, 3.33]);
+});
